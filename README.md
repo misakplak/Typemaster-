@@ -124,3 +124,4 @@ Find your IP:
 | PATCH  | /api/admin/settings         | Save app settings    |
 # typemaster
 # typemaster
+# typemaster
